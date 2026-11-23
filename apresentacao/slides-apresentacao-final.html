@@ -41,6 +41,8 @@
   .tbl { font-size: 27px; }
   .tbl tr:nth-child(even) { background: #EEF1F8; }
   .tbl th { background: #16254F; color: #F4F6FB; }
+  .tbl.compacta { font-size: 30px; }
+  .tbl.compacta th, .tbl.compacta td { padding: 0.2em 0.6em; }
   .phone { width: 250px; height: 560px; object-fit: contain; object-position: top; border-radius: 18px; border: 1px solid #D5DAE6; background: #fff; }
   .bullet { font-size: 30px; line-height: 1.35; color: #1A2233; }
   .escuro .bullet { color: #DCE3F2; }
@@ -89,7 +91,7 @@
 <p>• <b>White Label:</b> personalização dinâmica com cores, logo e nome de cada buffet.</p>
 </div>
 </div>
-<p class="num">2 / 14</p>
+<p class="num">2 / 15</p>
 <aside>Luis (45s): Para contextualizar o projeto: o Celebri Staff é o aplicativo da equipe do buffet no dia da festa. Ele conecta portaria, garçons e cozinha em um único ecossistema, substituindo papel e recados por uma solução digital White Label com a marca de cada buffet.</aside>
 </section>
 
@@ -103,7 +105,7 @@
 <div class="card"><h3>Escala combinada por mensagem</h3><p>O funcionário <b>confirma e faz check-in</b> pelo app; o gerente vê no painel.</p></div>
 </div>
 
-<p class="num">3 / 14</p>
+<p class="num">3 / 15</p>
 <aside>Luis (60s). A festa é rápida e barulhenta. Hoje o buffet depende de lista de papel, contagem de cabeça, garçom indo e voltando da cozinha e escala por mensagem. O app resolve esses quatro pontos com o celular de cada funcionário.</aside>
 </section>
 
@@ -120,7 +122,7 @@
 <p>• White Label: a marca do buffet ao identificar o e-mail</p></div>
 </div>
 
-<p class="num">4 / 14</p>
+<p class="num">4 / 15</p>
 <aside>Luis (45s): A documentação está no README do celebri-staff, na versão 3.0, do Marco 2. A visão é simples: o painel é do gerente, o app é da equipe no salão. Os objetivos são portaria ágil, escala sem recado, garçom ligado à cozinha e a marca do buffet aplicada automaticamente.</aside>
 </section>
 
@@ -135,8 +137,30 @@
 <p><b>Família Souza</b> — 4 pessoas no mesmo convite; o pai chega antes, o resto depois.</p>
 <p><b>Carla, gerente</b> — quer saber quantas pessoas já entraram sem sair de onde está.</p></div>
 </div>
-<p class="num">5 / 14</p>
+<p class="num">5 / 15</p>
 <aside>Luis (45s): O público são buffets infantis, casas de festas e espaços de casamento e formatura. Para pensar o app, seguimos três personas: a Marina na portaria, a família com um convite de 4 pessoas e a Carla, que acompanha os números no painel.</aside>
+</section>
+
+<section id="s_us" class="claro" style="gap:18px">
+<p class="kicker">Histórias de usuário · formato Como / quero / para que</p>
+<h2>O que cada papel precisa do app.</h2>
+<table class="tbl compacta">
+<thead><tr><th style="width:110px">ID</th><th>História de usuário</th></tr></thead>
+<tbody>
+<tr><td><b>US01</b></td><td>Como funcionário, quero entrar só com meu e-mail, para que o app aplique a marca do meu buffet.</td></tr>
+<tr><td><b>US02</b></td><td>Como funcionário, quero ver e confirmar minhas escalas, para que o gerente saiba quem vem.</td></tr>
+<tr><td><b>US03</b></td><td>Como porteiro, quero ler o QR do convite, para que a entrada seja rápida.</td></tr>
+<tr><td><b>US04</b></td><td>Como porteiro, quero um contador compartilhado, para que o buffet saiba quantos estão no salão.</td></tr>
+<tr><td><b>US11</b></td><td>Como garçom, quero anotar pedidos no mapa de mesas, para que a cozinha receba sem eu ir até lá.</td></tr>
+<tr><td><b>US12</b></td><td>Como cozinha, quero ver pedidos e estoque, para que eu saiba o que preparar e quando.</td></tr>
+<tr><td><b>US15</b></td><td>Como funcionário, quero telas legíveis no escuro, para que eu use o app com pressa e sem errar.</td></tr>
+<tr><td><b>US16</b></td><td>Como buffet, quero proteger contas e dados pessoais, para que eu opere com convidados reais.</td></tr>
+<tr><td><b>US18</b></td><td>Como gerente, quero abrir os módulos pelo app, para que eu cubra um funcionário sem me escalar.</td></tr>
+<tr><td><b>US07</b></td><td>Como porteiro, quero registrar entradas sem internet, para que a portaria não pare.</td></tr>
+</tbody>
+</table>
+<p class="num">6 / 15</p>
+<aside>Bruno (50s): Nossa documentação ágil organizou 18 histórias de usuário no formato Como / quero / para que. Aqui estão as principais: login com a marca do buffet, escalas, QR e contador na portaria, pedidos entre garçom e cozinha, usabilidade, segurança e LGPD. As duas últimas — gerente cobrindo módulos e portaria offline — estão planejadas para o próximo épico.</aside>
 </section>
 
 <section id="s05" class="claro">
@@ -161,7 +185,7 @@
 <p>• Estoque reservado ao evento com alerta de mínimo</p></div>
 </div>
 
-<p class="num">6 / 14</p>
+<p class="num">7 / 15</p>
 <aside>Leonardo (60s): As funcionalidades são divididas por perfil. Todos entram com e-mail, veem escalas e fazem check-in. O porteiro lida com QR e contador; o garçom com mesas e comanda; a cozinha com pedidos, cardápio e estoque. O que está marcado como entrega final são os itens que ficaram para o último épico.</aside>
 </section>
 
@@ -174,7 +198,7 @@
 <div class="card"><h3>Integridade</h3><p>IDs UUID, servidor como fonte única da verdade e contadores com <b>UPDATE atômico</b> — vários porteiros sem perder entradas.</p></div>
 <div class="card"><h3>Segurança e LGPD</h3><p>JWT de 8 h revogável, sessão no Android Keystore, filtro por buffet (<code>emp_id</code>), auditoria, exportação e anonimização.</p></div>
 </div>
-<p class="num">7 / 14</p>
+<p class="num">8 / 15</p>
 <aside>Bruno (50s): No salão, o funcionário está com pressa e o ambiente é escuro. Por isso padronizamos as telas, colocamos modo escuro e confirmação por vibração. Para não perder contagem entre porteiros, o contador é atômico no banco. E a segurança foi tratada antes de usar dados reais de convidados.</aside>
 </section>
 
@@ -186,7 +210,7 @@
 <div class="card"><h3>Backend & Dados</h3><p><b>Node.js + Express</b>, Sequelize ORM, JWT revogável e banco <b>PostgreSQL 15</b> via Docker.</p></div>
 <div class="card"><h3>Painel & Qualidade</h3><p><b>React + Tailwind</b> no painel web. CI/CD com GitHub Actions e <b>895 testes</b> automatizados.</p></div>
 </div>
-<p class="num">8 / 14</p>
+<p class="num">9 / 15</p>
 <aside>Leonardo (45s): Resumindo nossa stack: o app mobile foi desenvolvido em .NET MAUI com C#, leitura nativa de QR Code e sessão segura. No backend, Node.js e Express com PostgreSQL em Docker. O painel web utiliza React e Tailwind, e toda a entrega passa por pipeline de CI com 895 testes automatizados.</aside>
 </section>
 
@@ -209,7 +233,7 @@
 <div class="flowbox" style="width:100%;text-align:center;padding:26px 36px"><b>App Celebri Staff</b>Porteiro, garçom e cozinha operam sincronizados no dia da festa.</div>
 
 </div>
-<p class="num">10 / 14</p>
+<p class="num">11 / 15</p>
 <aside>Leonardo (45s): O ecossistema funciona em três pontas perfeitamente integradas: o painel web prepara o evento, a API central processa e isola os dados com regras de negócio e segurança, e o app mobile entrega a operação na mão da equipe.</aside>
 </section>
 
@@ -227,7 +251,7 @@
 <p><span class="tag plan">→</span> SMTP transacional de produção</p>
 <p><span class="tag plan">→</span> Modo offline da portaria</p></div>
 </div>
-<p class="num">11 / 14</p>
+<p class="num">12 / 15</p>
 <aside>Leonardo (45s): Fechamos os épicos com o app totalmente funcional, design system, validação em celular físico, 895 testes automatizados e segurança robusta. Com total transparência, mantemos em aberto apenas dois pontos de infraestrutura e resiliência: o SMTP transacional de produção e o modo offline da portaria.</aside>
 </section>
 
@@ -247,7 +271,7 @@
 <li>Geração de build de produção e publicação final do APK</li>
 </ol></div>
 </div>
-<p class="num">12 / 14</p>
+<p class="num">13 / 15</p>
 <aside>Luis (45s): Nossos próximos passos focam exatamente nas pendências abertas: ativar o SMTP de produção e finalizar o modo offline da portaria. Em seguida, avançamos com novas melhorias operacionais como foto em ocorrências e publicação do APK final.</aside>
 </section>
 
@@ -259,7 +283,7 @@
 <div class="card"><h3>Painel web + API central</h3><p>github.com/leoantoniassi/celebri</p><p class="legend">Documentação técnica, LGPD, migrations e suíte de testes do backend.</p></div>
 </div>
 
-<p class="num">13 / 14</p>
+<p class="num">14 / 15</p>
 <aside>Luis (30s): Os repositórios estão no GitHub: celebri-staff para o app e celebri para painel e API. O README do app concentra a documentação ágil, o roteiro de teste manual e os slides anteriores.</aside>
 </section>
 
